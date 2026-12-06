@@ -7,6 +7,8 @@ using System.Runtime.InteropServices.WindowsRuntime;
 using System.Security.Permissions;
 using System.Text;
 using System.Threading.Tasks;
+using System.Xml.Serialization;
+using Microsoft.SqlServer.Server;
 
 namespace _3dprinter
 {
@@ -20,9 +22,10 @@ namespace _3dprinter
             public string kerdes;
             public int max;
             public int min;
-
+            public string terv;
 
         }
+
 
         static void Main(string[] args)
         {
@@ -49,39 +52,62 @@ namespace _3dprinter
             harmadik.Tamasz = 2;
             modellek.Add(harmadik);
 
-            Console.WriteLine("1 - én választok  2 - Sorsolj  3 - új elem  0 - Kilépés");
-            int valasztas = int.Parse(Console.ReadLine());
 
 
-            switch (valasztas)
+            while (true)
             {
-                case 1:
-                    Nevek();
-                    string terv = Console.ReadLine();
-                    string kerdes = "Hány gramm anyag maradt a tekercsen? (1–2000)";
-                    int tekercs = szamotker(kerdes, 2000, 1);
-                    //NyomatDb(terv, tekercs);
-                    break;
-                case 2:
-                    Random random = new Random();
-                    int veletlen = random.Next(1, modellek.Count + 1);
-                    Console.WriteLine("A sorsolás eredménye: " + modellek[veletlen]);
-                    break;
-                case 3:
-                    Felvesz();
-                    break;
-                case 0:
-                    Environment.Exit(0);
-                    break;
-                default:
-                    Console.WriteLine("Nem létező parancs");
-                    break;
+
+                Console.WriteLine("1 - én választok  2 - Sorsolj  3 - új elem  0 - Kilépés");
+                int valasztas = int.Parse(Console.ReadLine());
 
 
+                switch (valasztas)
+                {
+                    case 1:
+                        Nevek();
+                        string kereses = Console.ReadLine();
+                        Keres(kereses);
+                        string kerdes = "Hány gramm anyag maradt a tekercsen? (1–2000)";
+                        int tekercs = szamotker(kerdes, 2000, 1);
+                        Modell valasztott = null;
+                        foreach (Modell m in modellek)
+                        {
+                            if (m.Nev == kereses)
+                            {
+                                valasztott = m;
+                            }
+
+
+                        }
+                        int darab = NyomatDb(valasztott, tekercs);
+                        Console.WriteLine("Ennyi db nyomtatható: " + darab);
+                        break;
+                    case 2:
+                        Random random = new Random();
+                        int veletlen = random.Next(0, modellek.Count);
+                        Console.WriteLine("A sorsolás eredménye: " + modellek[veletlen].Nev);
+                        string terv2 = modellek[veletlen].Nev;
+                        string kerdes2 = "Hány gramm anyag maradt a tekercsen? (1–2000)";
+                        int tekercs2 = szamotker(kerdes2, 2000, 1);
+                        Modell valasztott2 = modellek.Find(m => m.Nev == terv2);
+                        int darab2 = NyomatDb(valasztott2, tekercs2);
+                        Console.WriteLine("Ennyi db nyomtatható: " + darab2);
+                        break;
+                    case 3:
+                        Felvesz();
+                        break;
+                    case 0:
+                        Environment.Exit(0);
+                        break;
+                    default:
+                        Console.WriteLine("Nem létező parancs");
+                        break;
+
+
+
+                }
 
             }
-
-
 
             void Nevek()
             {
@@ -90,22 +116,39 @@ namespace _3dprinter
                     Console.WriteLine($"{x.Nev}");
                 }
             }
-            void Keres()
+
+            void Keres(string kereses2)
             {
-                string kereses = Console.ReadLine();
+
                 int x = 0;
-                foreach (Modell nev in modellek)
+                int rossz = 0;
+                foreach (Modell Nev in modellek)
+                {
+                    if (kereses2 != modellek[x].Nev)
+                    {
+                        rossz++;
+                    }
+                    x++;
+                }
+                if (rossz == modellek.Count)
+                {
+                    Console.WriteLine("Hibás adat, próbáld újra");
+                    kereses2 = Console.ReadLine();
+
+                }
+                else
                 {
 
-
+                    return;
                 }
 
             }
+
             void Felvesz()
             {
                 while (true)
                 {
-                    Console.Write("Add meg a modell nevét");
+                    Console.Write("Add meg a modell nevét: ");
                     string nev = Console.ReadLine();
 
                     Modell ujModell = new Modell();
@@ -155,6 +198,7 @@ namespace _3dprinter
         {
             int egy = terv.Tomeg + terv.Tamasz;
             return tekercs / egy;
+
         }
     }
 }

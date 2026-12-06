@@ -5,3 +5,10 @@ C:\Users\lazar\source\repos\3dprinter\3dprinter\bin\Debug\3dprinter.exe
 C:\Users\lazar\source\repos\3dprinter\3dprinter\bin\Debug\3dprinter.pdb
 C:\Users\lazar\source\repos\3dprinter\3dprinter\obj\Debug\3dprinter.exe
 C:\Users\lazar\source\repos\3dprinter\3dprinter\obj\Debug\3dprinter.pdb
+C:\Users\lazar\Documents\SULI\zigatronyproject\3dprinter\3dprinter\bin\Debug\3dprinter.exe.config
+C:\Users\lazar\Documents\SULI\zigatronyproject\3dprinter\3dprinter\bin\Debug\3dprinter.exe
+C:\Users\lazar\Documents\SULI\zigatronyproject\3dprinter\3dprinter\bin\Debug\3dprinter.pdb
+C:\Users\lazar\Documents\SULI\zigatronyproject\3dprinter\3dprinter\obj\Debug\3dprinter.csproj.AssemblyReference.cache
+C:\Users\lazar\Documents\SULI\zigatronyproject\3dprinter\3dprinter\obj\Debug\3dprinter.csproj.CoreCompileInputs.cache
+C:\Users\lazar\Documents\SULI\zigatronyproject\3dprinter\3dprinter\obj\Debug\3dprinter.exe
+C:\Users\lazar\Documents\SULI\zigatronyproject\3dprinter\3dprinter\obj\Debug\3dprinter.pdb
