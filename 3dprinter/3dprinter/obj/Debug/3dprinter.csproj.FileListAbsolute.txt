@@ -12,3 +12,11 @@ C:\Users\lazar\Documents\SULI\zigatronyproject\3dprinter\3dprinter\obj\Debug\3dp
 C:\Users\lazar\Documents\SULI\zigatronyproject\3dprinter\3dprinter\obj\Debug\3dprinter.csproj.CoreCompileInputs.cache
 C:\Users\lazar\Documents\SULI\zigatronyproject\3dprinter\3dprinter\obj\Debug\3dprinter.exe
 C:\Users\lazar\Documents\SULI\zigatronyproject\3dprinter\3dprinter\obj\Debug\3dprinter.pdb
+C:\Users\lazar.lorinc\Documents\zigatronyproject\3dprinter\3dprinter\bin\Debug\3dprinter.exe.config
+C:\Users\lazar.lorinc\Documents\zigatronyproject\3dprinter\3dprinter\bin\Debug\3dprinter.exe
+C:\Users\lazar.lorinc\Documents\zigatronyproject\3dprinter\3dprinter\bin\Debug\3dprinter.pdb
+C:\Users\lazar.lorinc\Documents\zigatronyproject\3dprinter\3dprinter\obj\Debug\3dprinter.csproj.AssemblyReference.cache
+C:\Users\lazar.lorinc\Documents\zigatronyproject\3dprinter\3dprinter\obj\Debug\3dprinter.exe.config
+C:\Users\lazar.lorinc\Documents\zigatronyproject\3dprinter\3dprinter\obj\Debug\3dprinter.csproj.CoreCompileInputs.cache
+C:\Users\lazar.lorinc\Documents\zigatronyproject\3dprinter\3dprinter\obj\Debug\3dprinter.exe
+C:\Users\lazar.lorinc\Documents\zigatronyproject\3dprinter\3dprinter\obj\Debug\3dprinter.pdb
